@@ -1,18 +1,17 @@
-# Final Warrior para PC
+# 5J Last Survivor para PC
 
 Jogo de tiro online (battle royale) para Windows.
 
-## ⬇️ [BAIXAR O INSTALADOR](https://github.com/melhorcsdobrasil01-arch/final-warrior-pc/releases/latest/download/Final-Warrior-Instalador.exe)
+## ⬇️ [BAIXAR O INSTALADOR](https://github.com/melhorcsdobrasil01-arch/final-warrior-pc/releases/latest/download/5J-Last-Survivor-Instalador.exe)
 
 ### Como instalar
 1. Clique em **BAIXAR O INSTALADOR** (acima).
-2. Abra o arquivo **Final-Warrior-Instalador.exe** que baixou.
+2. Abra o arquivo **5J-Last-Survivor-Instalador.exe** que baixou.
 3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**.
-4. Pronto: o atalho **Final Warrior** aparece na Área de Trabalho.
+4. Pronto: o atalho **5J Last Survivor** aparece na Área de Trabalho.
 
-### O que o programa tem
-- Usa a placa de vídeo do PC, com qualidade alta.
-- Tela cheia (**F11** liga e desliga, **F5** recarrega o jogo).
-- Atualiza sozinho: toda novidade do jogo já aparece, sem instalar de novo.
+### Bom saber
+- Precisa de Windows 10 ou 11 (64 bits), placa de vídeo e internet.
+- Quando sai versão nova, o jogo avisa no lobby: é só clicar em **ATUALIZAR AGORA**.
 
-Prefere jogar no navegador? Abra **https://ilha-de-fogo.onrender.com**
+Site oficial: **https://ilha-de-fogo.onrender.com**
